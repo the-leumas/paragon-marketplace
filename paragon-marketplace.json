@@ -1,0 +1,22 @@
+{
+  "name": "Paragon Marketplace",
+  "servers": [
+    {
+      "id": "obsidian",
+      "name": "Obsidian Vault",
+      "publisher": "the-leumas",
+      "description": "Read, search, outline, graph-explore, and safely edit one or more Obsidian Markdown vaults with multi-vault routing, auto-discovery, tag, task, and daily-note tools.",
+      "category": "productivity",
+      "transport": "stdio",
+      "command": "go",
+      "args": ["run", "github.com/the-leumas/obsidian-mcp/cmd/obsidian-mcp@v0.2.1"],
+      "requires": [],
+      "repo_url": "https://github.com/the-leumas/obsidian-mcp",
+      "env_hints": {
+        "OBSIDIAN_VAULT_PATH": "/path/to/single/vault (optional if using OBSIDIAN_VAULT_PATHS or OBSIDIAN_DISCOVER)",
+        "OBSIDIAN_VAULT_PATHS": "personal=/path/one,work=/path/two (optional)",
+        "OBSIDIAN_DISCOVER": "1 (set to 1 to auto-discover all .obsidian folders under $HOME)"
+      }
+    }
+  ]
+}
