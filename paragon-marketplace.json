@@ -9,7 +9,7 @@
       "category": "productivity",
       "transport": "stdio",
       "command": "go",
-      "args": ["run", "github.com/the-leumas/obsidian-mcp/cmd/obsidian-mcp@v0.2.1"],
+      "args": ["run", "github.com/the-leumas/obsidian-mcp/cmd/obsidian-mcp@v0.2.3"],
       "requires": [],
       "repo_url": "https://github.com/the-leumas/obsidian-mcp",
       "env": [
