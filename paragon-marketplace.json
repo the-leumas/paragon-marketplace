@@ -12,10 +12,31 @@
       "args": ["run", "github.com/the-leumas/obsidian-mcp/cmd/obsidian-mcp@v0.2.1"],
       "requires": [],
       "repo_url": "https://github.com/the-leumas/obsidian-mcp",
+      "env": [
+        {
+          "key": "OBSIDIAN_DISCOVER",
+          "label": "Auto-discover vaults",
+          "description": "Auto-discover all folders containing .obsidian under your home directory",
+          "default": "1",
+          "required": false
+        },
+        {
+          "key": "OBSIDIAN_VAULT_PATH",
+          "label": "Primary Vault Path",
+          "description": "Direct path to an Obsidian vault (optional when auto-discover is enabled)",
+          "required": false
+        },
+        {
+          "key": "OBSIDIAN_VAULT_PATHS",
+          "label": "Multiple Vaults",
+          "description": "Named vaults: personal=/path/one,work=/path/two (optional)",
+          "required": false
+        }
+      ],
       "env_hints": {
-        "OBSIDIAN_VAULT_PATH": "/path/to/single/vault (optional if using OBSIDIAN_VAULT_PATHS or OBSIDIAN_DISCOVER)",
-        "OBSIDIAN_VAULT_PATHS": "personal=/path/one,work=/path/two (optional)",
-        "OBSIDIAN_DISCOVER": "1 (set to 1 to auto-discover all .obsidian folders under $HOME)"
+        "OBSIDIAN_DISCOVER": "1 (auto-discovers all .obsidian folders under $HOME, enabled by default)",
+        "OBSIDIAN_VAULT_PATH": "/path/to/single/vault (optional)",
+        "OBSIDIAN_VAULT_PATHS": "personal=/path/one,work=/path/two (optional)"
       }
     }
   ]
